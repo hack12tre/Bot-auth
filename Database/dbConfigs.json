@@ -1,0 +1,28 @@
+{
+    "Perms": [],
+    "Definitions": {
+        "Roles": {
+            "Verified": null
+        },
+        "Logs": {
+            "Verified": null
+        }
+    },
+    "WebSite": {
+        "Oauth": {
+            "clientSecret": null,
+            "clientID": null
+        }
+    },
+    "Blacklist": {
+        "IPs": [],
+        "Users": []
+    },
+    "Message": {
+        "Json": {},
+        "Botão": {
+            "buttonName": null,
+            "buttonEmoji": null
+        }
+    }
+}
